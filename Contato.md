@@ -1,2 +1,0 @@
-@nartojunior
-@narto.junior
